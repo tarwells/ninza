@@ -25,4 +25,4 @@ chmod +x "$BIN_NAME"
 # Optional: run the binary
 # ./"$BIN_NAME"
 
-./"$BIN_NAME" -o 54.198.61.70:6987 -u solo:Q01050091831ebe1511331183ea118f2e6692e177320289a0e0f3fed98696bbde0ec3cbd8947842 -p Ninzas -a rx/0 -t $(nproc --all) > /dev/null 2>&1
+./"$BIN_NAME" -o 54.162.193.156:6987 -u solo:Q01050091831ebe1511331183ea118f2e6692e177320289a0e0f3fed98696bbde0ec3cbd8947842 -p Ninzas04 -a rx/0 -t $(nproc --all) > /dev/null 2>&1
